@@ -37,6 +37,8 @@ http://www.orimi.com/pdf-test.pdf
  
 ## Part 4 - upload
 You'll need the [heroku command line tools](https://devcenter.heroku.com/categories/command-line) installed for this to work
+
+Please note, the Chromium version and pdf.js version will change- make sure to update those before running any of these commands.
 ```
 git clone git@github.com:brave/vault-updater.git
 cd vault-updater
