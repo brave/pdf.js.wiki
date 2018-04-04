@@ -30,10 +30,13 @@ look at the PDF.JS version in `build/chromium/manifest.json` (built above in Par
 cd into `Extensions/jdbefljfgobbmcidnmpjamcbhnbphjnb` in the appData directory that will be used when testing (ex: `~/Libraries/Application Support/brave-development`) and remove the subdirectory which is a version number
 make a new directory with the new version number from above
 
-`cp build/chromium/*` into the new directory
+`cp -rp ./build/chromium/*` into the new directory
 
-At this point, you can perform manual testing.  We need to define an official process, but this is a site I always use for smoke testing:
+At this point, you can perform manual testing.  Start off by trying this URL:
 http://www.orimi.com/pdf-test.pdf
+
+If that works great please proceed testing using this test template (thanks, @kjozwiak!)
+https://github.com/brave/browser-laptop/wiki/%5BDraft%5D-PDF.js-Manual-Test-Template
  
 ## Part 4 - upload
 You'll need the [heroku command line tools](https://devcenter.heroku.com/categories/command-line) installed for this to work
