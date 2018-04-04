@@ -32,8 +32,9 @@ make a new directory with the new version number from above
 
 `cp -rp ./build/chromium/*` into the new directory
 
-At this point, you can perform manual testing.  Start off by trying this URL:
-http://www.orimi.com/pdf-test.pdf
+At this point, you can perform manual testing.  You can start of by trying these URL:
+- http://www.orimi.com/pdf-test.pdf
+- https://www.adobe.com/support/products/enterprise/knowledgecenter/media/c4611_sample_explain.pdf
 
 If that works great please proceed testing using this test template (thanks, @kjozwiak!)
 https://github.com/brave/browser-laptop/wiki/%5BDraft%5D-PDF.js-Manual-Test-Template
